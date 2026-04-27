@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products select</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Modify the products</h1>
+        <select id="productSelect" class="small-control">
+            <option value="">Choose the product</option>
+        </select>
+
+        <form id="productDetails" class="product-form hidden">
+            <div>
+                <label for="productId">id</label>
+                <input id="productId" class="small-control" type="text">
+            </div>
+            <div>
+                <label for="productName">name</label>
+                <input id="productName" class="small-control" type="text">
+            </div>
+            <div>
+                <label for="productPrice">price</label>
+                <input id="productPrice" class="small-control" type="text">
+            </div>
+            <button class="small-control" type="button">Save</button>
+        </form>
+    </main>
+</body>
+</html>

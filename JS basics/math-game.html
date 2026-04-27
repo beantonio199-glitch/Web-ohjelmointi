@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator1</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="math-game">
+        <h1>Math game</h1>
+        <section id="gameArea">
+            <div class="task-line">TASK <span id="taskNumber">1</span> / 5</div>
+            <div class="points-line"><span id="points" class="points-box">0</span> POINTS</div>
+            <div class="math-row">
+                <div id="mathFirst" class="number-box">6</div>
+                <div class="math-symbol">+</div>
+                <div id="mathSecond" class="number-box">1</div>
+                <div class="math-symbol">=</div>
+            </div>
+            <div class="answer-row">
+                <input id="answer" type="number">
+                <button id="sendAnswer" type="button">Send</button>
+            </div>
+        </section>
+        <div id="finalResult" class="final-result hidden"></div>
+    </main>
+</body>
+</html>

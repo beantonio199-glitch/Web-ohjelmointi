@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Todos</h1>
+        <div class="filter-row">
+            <label for="titleSearch">Search by title</label>
+            <input id="titleSearch" class="small-control" type="search">
+            <span>€</span>
+            <select id="userSelect" class="small-control">
+                <option value="">Choose user</option>
+            </select>
+        </div>
+        <label><input id="completedOnly" type="checkbox"> Completed</label>
+        <table id="todosTable" class="todos-table"></table>
+    </main>
+</body>
+</html>

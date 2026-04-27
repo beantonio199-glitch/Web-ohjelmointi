@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products price filter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Modify the products</h1>
+        <div class="filter-row">
+            <label for="maxPrice">Max price</label>
+            <input id="maxPrice" class="small-control" type="number" value="3" step="0.1">
+            <span>€</span>
+            <button id="applyPriceFilter" class="small-control" type="button">Apply</button>
+        </div>
+        <table id="productsTable" class="product-table"></table>
+    </main>
+</body>
+</html>

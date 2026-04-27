@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Expenses</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="travel">
+        <h1>Travel Expenses</h1>
+        <label for="travelKilometers">Kilometers</label>
+        <input id="travelKilometers" type="number" value="100">
+
+        <label for="travelDays">Days</label>
+        <input id="travelDays" type="number" value="3">
+
+        <label class="hidden" for="country">Country</label>
+        <select id="country">
+            <option>Finland</option>
+            <option selected>Sweden</option>
+            <option>Norway</option>
+        </select>
+
+        <div>
+            <button id="countTravel" type="button">COUNT expenses</button>
+        </div>
+
+        <div id="travelResult" class="travel-result">Sum of expenses is 170€</div>
+    </main>
+</body>
+</html>

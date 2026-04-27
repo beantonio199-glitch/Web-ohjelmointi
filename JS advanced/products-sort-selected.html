@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products selected sort</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Sort the products by selected criteria</h1>
+        <select id="sortCriteria" class="small-control">
+            <option value="id">Choose the sort criteria</option>
+            <option value="name">name</option>
+            <option value="price">price</option>
+            <option value="category">category</option>
+            <option value="discount">discount</option>
+        </select>
+        <table id="selectedSortedProducts" class="product-table"></table>
+    </main>
+</body>
+</html>

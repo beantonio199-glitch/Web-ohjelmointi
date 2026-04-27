@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tehtava 5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="form-page">
+    <form class="registration-form">
+        <h1>Registration form</h1>
+
+        <h2>Personal information</h2>
+        <div class="form-row">
+            <label for="firstname">First name</label>
+            <input id="firstname" name="firstname" type="text">
+        </div>
+        <div class="form-row">
+            <label for="lastname">Lastname</label>
+            <input id="lastname" name="lastname" type="text">
+        </div>
+        <div class="form-row">
+            <label for="email">E-mail:</label>
+            <input id="email" name="email" type="email">
+        </div>
+
+        <fieldset class="fieldset-box">
+            <legend>Sex</legend>
+            <label><input name="sex" type="radio" value="man"> Man</label>
+            <label><input name="sex" type="radio" value="woman"> Woman</label>
+        </fieldset>
+
+        <div class="form-row birth-row">
+            <label for="birth">Date of Birth:</label>
+            <input id="birth" name="birth" type="date">
+        </div>
+
+        <h2>Study information</h2>
+        <div class="form-row">
+            <label for="programme">Programme</label>
+            <select id="programme" name="programme">
+                <option>Machine Learning</option>
+                <option>Web Development</option>
+                <option>Business IT</option>
+            </select>
+        </div>
+
+        <div class="checkboxes">
+            <p>Course selections</p>
+            <label><input name="courses" type="checkbox" value="industrial-project"> Industrial Project</label>
+            <label><input name="courses" type="checkbox" value="web-programming"> Web Programming</label>
+            <label><input name="courses" type="checkbox" value="iot"> IOT</label>
+        </div>
+
+        <h2>Other</h2>
+        <textarea name="other"></textarea>
+        <button type="submit">Send</button>
+    </form>
+</body>
+</html>

@@ -278,7 +278,15 @@ async function initWeather() {
     }
 
     const result = document.getElementById("weatherResult");
-    const apiKey = "YOUR_API_KEY";
+    const apiKey = "20044a33de6978a7df8cc496aa4dab23";
+
+    function showWeatherError(message) {
+        result.innerHTML = "";
+        const error = document.createElement("p");
+        error.className = "error";
+        error.textContent = message;
+        result.appendChild(error);
+    }
 
     citySelect.addEventListener("change", async function () {
         const city = citySelect.value;
@@ -296,12 +304,18 @@ async function initWeather() {
             const url = "https://api.openweathermap.org/data/2.5/weather?q=" + encodeURIComponent(city) + "&appid=" + apiKey + "&units=metric";
             const response = await fetch(url);
             const data = await response.json();
+
+            if (!response.ok) {
+                showWeatherError("Weather data could not be loaded: " + data.message);
+                return;
+            }
+
             result.innerHTML =
                 "<p>Temperature: " + data.main.temp + " °C</p>" +
                 "<p>Humidity: " + data.main.humidity + " %</p>" +
                 "<p>Wind speed: " + data.wind.speed + " m/s</p>";
         } catch (error) {
-            result.innerHTML = '<p class="error">Weather data could not be loaded.</p>';
+            showWeatherError("Weather data could not be loaded.");
         }
     });
 }
